@@ -1,0 +1,37 @@
+name: codeswap
+description: "Barcode to DataMatrix-code conversion application"
+
+publish_to: 'none'
+version: 1.1.0+1
+
+platforms:
+  android:
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.2
+  permission_handler: ^12.0.1
+  mobile_scanner: ^7.0.1
+  share_plus: ^12.0.0
+  photo_manager: ^3.7.1
+  zxing_widget: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: "launcher"
+  ios: true,
+  linux: true,
+  image_path: "assets/images/CodeSwapIcon.png"
+  remove_alpha_ios: false
